@@ -1,0 +1,164 @@
+/* =========================
+   GLOBAL
+========================= */
+
+QWidget {
+    background-color: #0b0f14;
+    color: #d7f7d4;
+    font-family: Consolas;
+    font-size: 14px;
+}
+
+/* =========================
+   LOGIN TITLE
+========================= */
+
+#title {
+    font-size: 34px;
+    font-weight: bold;
+    color: #00ff9d;
+    letter-spacing: 3px;
+}
+
+#subtitle {
+    font-size: 14px;
+    color: #7ef9b3;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+
+QLineEdit {
+    background-color: #101820;
+    border: 2px solid #00ff9d;
+    border-radius: 10px;
+    padding: 12px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 2px solid #00ffaa;
+    background-color: #13232f;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+QPushButton {
+    background-color: #00ff9d;
+    color: #000000;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #00ffaa;
+}
+
+QPushButton:pressed {
+    background-color: #00cc7a;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+#dashboardTitle {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00ff9d;
+    padding-bottom: 10px;
+}
+
+#statusLabel {
+    color: #00ff9d;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* =========================
+   LIST WIDGET
+========================= */
+
+QListWidget {
+    background-color: #101820;
+    border: 2px solid #00ff9d;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+QListWidget::item {
+    padding: 10px;
+}
+
+QListWidget::item:selected {
+    background-color: #00ff9d;
+    color: black;
+}
+
+/* =========================
+   TEXT AREA
+========================= */
+
+QTextEdit {
+    background-color: #101820;
+    border: 2px solid #00ff9d;
+    border-radius: 10px;
+    padding: 10px;
+    color: #d7f7d4;
+    font-size: 13px;
+}
+
+/* =========================
+   CHAT LABEL
+========================= */
+
+#channelLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #00ff9d;
+    padding-bottom: 8px;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+QScrollBar:vertical {
+    border: none;
+    background: #101820;
+    width: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #00ff9d;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* =========================
+   MESSAGE BOX
+========================= */
+
+QMessageBox {
+    background-color: #0b0f14;
+}
+
+QMessageBox QLabel {
+    color: #ffffff;
+}
+
+QMessageBox QPushButton {
+    min-width: 80px;
+}
